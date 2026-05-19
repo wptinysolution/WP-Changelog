@@ -1,0 +1,63 @@
+
+= 2.2.8 ( 06 Apr, 2026 ) =
+* Improvement: Price value save as empty and not purchasable.
+
+= 2.2.7 ( Mar 30, 2026 ) =
+* Improvement: UI Improvement and Sanitization
+
+= 2.2.6 ( Feb 10, 2026 ) =
+* Fixed: Admin UI Improvements
+* Fixed: Price Display Issue on Single Page
+
+= 2.2.5 (Jan 28, 2026) =
+* Fixed: Data Type Issue resolve and loading issue fixed.
+
+= 2.2.4 ( Nov 15, 2025 ) =
+* Fixed: Activation Hook Run properly.
+* Fixed: Display Price Issue resolve
+
+= 2.2.3 ( Oct 27, 2025 ) =
+* Fixed: Deprecated Asset Handler resolve
+* Update: Product MEta field Settings Label Changes
+
+= 2.2.2 ( Aug 20, 2025 ) =
+* Fixed: Support Url Change
+* Fixed: Display Price Issue resolve
+
+= 2.2.1 ( Aug 12, 2025 ) =
+* Fixed: Price Multiple Calculation Issue Fixed
+
+= 2.2.0 ( Jul 30, 2025 ) =
+* Update: CPT Price Cart Calculation Functionality
+* Change: Hooks `cptwoo_product_get_price` Parameters Changes
+* Fixed: Price Conflicting With 3rd Party Plugin
+* Visual Composer Compatibility.
+
+= 2.0.10 ( January 27, 2025 ) =
+* Support: Woocommerce Assets Added Admin Page
+
+= 2.0.0 ( June 25, 2024 ) =
+* Updated: File Structure Change
+* Updated: Hooks System Implement By Hooks Loader
+* Added: Upgrade Notice added
+
+= 1.3.10 ( May 28, 2024 ) =
+* Fixed: Admin Page Issue
+* Added: Submenu Added
+* Added: New Feature Compatibility For addons
+
+= 1.3.0 ( February 08, 2024 ) =
+* Support: Addons Compatibility
+* Fix: Single Page Issue
+* Added: Archive Page Similar to Shop Page
+* Added: Single Page Similar to Product Page
+
+= 1.2.0 ( 11 December, 2023 ) =
+* Added: Addons Support For Variation CPT
+* Support: Both single and archive pages can exhibit a layout similar to the WooCommerce page
+
+= 1.1.0 ( October 24, 2023 ) =
+* Added: More meta field added
+
+1.0.0 ( August 06, 2023 )
+* Initial Plugin.
