@@ -1,4 +1,14 @@
 
+= 2.2.9 (Jun 21, 2026)=
+* Improvement: Improvement Export Import UI
+
+= 2.2.8 ( May 21, 2026 )=
+* Optimize: Uses Images Detection Functionality makes More Optimize.
+
+= 2.2.7 ( May 20, 2026 )=
+* Added: Option For Delete Plugin Data on Uninstall
+* Fixed: Settings Pages Images Count as uses currently.
+
 = 2.2.6 ( May 16, 2026 )=
 * Fixed: Used/Un-Used Image Scanning WooCommerce Category Issue Resolve
 * Improvement: Used/Un-Used Image Scanning More Functional
