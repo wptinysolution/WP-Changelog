@@ -1,4 +1,20 @@
 
+= 2.2.11 (Sep 15, 2026) =
+* Fix: Resolved a PHP memory exhaustion error ("Allowed memory size exhausted") on supported post types configured as variable products. Price display could re-enter itself while resolving variation prices, causing runaway memory use.
+* Fix: Price filters no longer error when passed a value that is not a product object.
+* Improvement: A variable product whose lowest and highest price are the same now shows a single price instead of an identical price range.
+
+= 2.2.10 (Aug 10, 2026) =
+* Improvement: Rewrote the plugin readme with clearer feature descriptions, use cases, and setup steps.
+* Improvement: Updated WooCommerce tested-up-to version.
+* Fix: Review notice button text color no longer inherits the admin link color.
+
+= 2.2.9 (21 May, 2026) =
+* Improvement: Save settings notification UI.
+
+= 2.2.8.1 (26 Apr, 2026) =
+* Improvement: Documentation and URL updates.
+
 = 2.2.8 ( 06 Apr, 2026 ) =
 * Improvement: Price value save as empty and not purchasable.
 
